@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EduGen - AI Lecture Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>EduGen - AI Lecture Generator</h1>
+    <p>Enter a topic, select options, then click Generate.</p>
+
+    <textarea id="topicInput" placeholder="e.g. Explain photosynthesis for 10th-grade students"></textarea>
+
+    <div class="row">
+      <select id="audience">
+        <option>High School</option>
+        <option>Middle School</option>
+        <option>College</option>
+        <option>Corporate</option>
+      </select>
+
+      <select id="length">
+        <option value="3">3 min</option>
+        <option value="5" selected>5 min</option>
+        <option value="10">10 min</option>
+      </select>
+
+      <select id="theme">
+        <option>Minimalist</option>
+        <option>Chalkboard</option>
+        <option>Corporate</option>
+      </select>
+    </div>
+
+    <button id="generateBtn">Generate Lecture</button>
+
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
